@@ -201,5 +201,13 @@
         "podcast_author": "SUPERFLAME",
         "cover_image": "https://raw.githubusercontent.com/Sorcier88/special-bassoon/refs/heads/main/cover/pic_au_vent_ne_répond_plus.png",
         "sponsorblock_categories": "sponsor,intro,outro,selfpromo"
+    }, 
+    {
+    "filename": "ego.xml",
+        "url": "https://www.youtube.com/@ego_one/videos", 
+        "podcast_name": "EGO",
+        "podcast_author": "EGO",
+        "cover_image": "https://raw.githubusercontent.com/Sorcier88/special-bassoon/refs/heads/main/cover/ego.png",
+        "sponsorblock_categories": "sponsor,intro,outro,selfpromo"
     }
 ]
